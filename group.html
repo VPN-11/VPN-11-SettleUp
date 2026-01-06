@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Group | SettleUp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Create a Group</h2>
+
+    <label>Group Name</label>
+    <input type="text" id="groupName" placeholder="e.g. Goa Trip">
+
+    <label>Add Members</label>
+    <input type="text" id="memberName" placeholder="Enter member name">
+    <button class="btn secondary" onclick="addMember()">Add Member</button>
+
+    <ul id="memberList">
+      <!-- Member names will appear here -->
+    </ul>
+
+    <a href="expense.html" class="btn primary" onclick="saveGroupName()">Continue</a>
+  </div>
+
+  <!-- JS should be loaded at the END -->
+  <!-- Firebase SDKs (required for plain HTML) -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyBm6wZWLiVn5eOTErr9g1ycPGt9FJjEJHk",
+    authDomain: "settleup-7152c.firebaseapp.com",
+    projectId: "settleup-7152c",
+    storageBucket: "settleup-7152c.firebasestorage.app",
+    messagingSenderId: "230831520364",
+    appId: "1:230831520364:web:b734856ab093f88fd7b649"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+</script>
+
+<!-- Your app logic -->
+<script src="script.js"></script>
+<script>
+  renderMembers();
+</script>
+</body>
+
+</html>

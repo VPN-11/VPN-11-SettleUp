@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Summary | SettleUp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Balance Summary</h2>
+
+    <ul id="balanceList">
+      <!-- Example:
+      <li>Rahul owes Ankit ₹300</li>
+      -->
+    </ul>
+
+    <a href="expense.html" class="btn secondary">Add Another Expense</a>
+  </div>
+  <!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyBm6wZWLiVn5eOTErr9g1ycPGt9FJjEJHk",
+    authDomain: "settleup-7152c.firebaseapp.com",
+    projectId: "settleup-7152c",
+    storageBucket: "settleup-7152c.firebasestorage.app",
+    messagingSenderId: "230831520364",
+    appId: "1:230831520364:web:b734856ab093f88fd7b649"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+</script>
+
+<script src="script.js"></script>
+<script>
+  showSummary();
+</script>
+</body>
+
+</html>

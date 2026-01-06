@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Expense | SettleUp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Add Expense</h2>
+
+    <label>Expense Amount</label>
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <label>Paid By</label>
+    <select id="paidBy">
+      <!-- Member options will come here -->
+    </select>
+
+    <button class="btn primary" onclick="addExpense()">Add Expense</button>
+
+    <a href="summary.html" class="btn secondary">View Summary</a>
+  </div>
+
+  <!-- Load JS -->
+  <!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyBm6wZWLiVn5eOTErr9g1ycPGt9FJjEJHk",
+    authDomain: "settleup-7152c.firebaseapp.com",
+    projectId: "settleup-7152c",
+    storageBucket: "settleup-7152c.firebasestorage.app",
+    messagingSenderId: "230831520364",
+    appId: "1:230831520364:web:b734856ab093f88fd7b649"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+</script>
+
+<script src="script.js"></script>
+<script>
+  populatePaidBy();
+</script>
+</body>
+
+</html>
